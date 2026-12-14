@@ -1,12 +1,21 @@
 {
   "name": "lumanigeria",
   "compatibility_date": "2026-07-10",
-  "compatibility_flags": ["nodejs_compat"],
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "luma-submissions",
-      "database_id": "3b41bd19-1362-4bce-9970-2cb741b7466e",
-    },
+  "compatibility_flags": [
+    "nodejs_compat"
   ],
+  "keep_vars": true,
+  "main": "web-v2/worker.mjs",
+  "assets": {
+    "directory": "web-v2/site",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/api",
+      "/api/*",
+      "/admin",
+      "/admin/*"
+    ]
+  }
 }

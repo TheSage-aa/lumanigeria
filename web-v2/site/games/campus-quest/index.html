@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore a 3D campus and practice three small ways to make it easier for others to find help and feel welcome.">
+<title>Campus Quest • LUMA Games</title>
+<link rel="stylesheet" href="./quest.css"><script defer src="./quest.js"></script>
+</head>
+<body>
+<header class="site-head"><a class="back" href="/games/"><span aria-hidden="true">←</span> LUMA Games</a><span class="edition">FIELD GAME <b>01</b></span></header>
+<main>
+  <div class="intro"><div><p class="overline"><i></i> A LUMA FIELD GAME</p><h1>Campus Quest</h1><p>A new student is trying to find their way. Explore campus, meet three people, and make the route easier for whoever comes next.</p></div><span class="time">3–5 MIN <b>·</b> SOLO</span></div>
+  <section class="game" aria-label="Campus Quest game">
+    <div class="stage">
+      <canvas id="world" tabindex="0" aria-label="Campus map. Use W A S D or arrow keys to move; press Enter to talk. You can also choose a destination under Quick travel.">The game offers a text-based Quick travel mode below.</canvas>
+      <div class="map-chip"><i></i> THE CAMPUS QUAD <span>· TAP A MARKER</span></div>
+      <div class="location" id="location">START · SOUTH GATE</div>
+      <button class="talk" id="talk" type="button" hidden>Talk <kbd>↵</kbd></button>
+    </div>
+    <aside class="mission" aria-label="Quest log">
+      <div class="mission-head"><span>QUEST LOG</span><small id="progress" aria-live="polite">0 / 3</small></div>
+      <ol id="missions">
+        <li><b class="badge amber">01</b><div><strong>Inform</strong><small>Meet Sade at the noticeboard</small></div><span class="tick" aria-hidden="true"></span></li>
+        <li><b class="badge blue">02</b><div><strong>Advocate</strong><small>Meet Tari at the student forum</small></div><span class="tick" aria-hidden="true"></span></li>
+        <li><b class="badge pink">03</b><div><strong>Belong</strong><small>Meet Amina in the courtyard</small></div><span class="tick" aria-hidden="true"></span></li>
+      </ol>
+      <div class="instructions"><b>How to play</b><p>Tap a marker or use <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> / arrow keys to move. Go to a marker and choose <b>Talk</b>.</p></div>
+      <details class="travel"><summary>Quick travel · text-friendly</summary><div id="travel"></div></details>
+      <button id="restart" class="restart" type="button">Restart game</button>
+    </aside>
+  </section>
+  <p class="foot">No sign-in or personal information. Your progress lasts until you close or reload this page.</p>
+  <noscript><p>This game needs JavaScript. For a no-script alternative, visit <a href="/projects/">LUMA’s projects</a>.</p></noscript>
+</main>
+<dialog id="scene" aria-labelledby="scene-title">
+ <div class="dialog-body">
+  <div class="dialog-top"><p class="overline" id="scene-kicker"></p><button id="close" type="button" aria-label="Close conversation">×</button></div>
+  <h2 id="scene-title"></h2><p id="scene-prompt"></p>
+  <div id="options"></div><p id="feedback" role="status" aria-live="polite"></p>
+  <button id="next" type="button" hidden>Keep exploring</button>
+ </div>
+</dialog>
+</body></html>

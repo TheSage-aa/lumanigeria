@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F9F9F7"><title>LUMA | Young people. More possibilities.</title><link rel="icon" href="favicon.ico">
+<style>
+:root{--ink:#252525;--muted:#525252;--page:#F9F9F7;--edge:#E7E7E3;--violet:#252525;--max:1130px;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--page)}
+*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #0047ff;outline-offset:4px}.wrap{width:min(var(--max),calc(100% - clamp(32px,10vw,122px)));margin-inline:auto}.header{position:relative;z-index:8}.nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;height:75px}.brand{display:inline-flex;align-items:center;justify-content:center;background:#252525;border-radius:8px;padding:6px 9px}.brand img{display:block;height:32px;width:auto}.nav-links{display:flex;gap:clamp(.75rem,4vw,2.2rem);font-size:.9rem;font-weight:650}.nav-links a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:4px}.mast{position:relative;isolation:isolate}.hero{padding-top:clamp(18px,4.35vh,49px);padding-bottom:21px}.hero-sheet{width:min(894px,calc(100% - 60px));margin-inline:auto;text-align:center;position:relative;z-index:4;background:#fff;border:1px solid var(--edge);box-shadow:0 10px 28px #0000000c,0 2px 3px #00000007;border-radius:19px;padding:clamp(26px,5vw,70px);padding-bottom:clamp(28px,4vw,55px)}.hero-sheet:before{display:none;position:absolute;content:"";background:#E7E7E3;width:7px;height:38px;top:clamp(29px,5vw,75px);left:-1px;border-radius:0 6px 6px 0}.eyebrow{font-size:.74rem;font-weight:740;letter-spacing:.13em;text-transform:uppercase;color:#5a5a57}.slogan{font-size:clamp(42px,7.1vw,92px);font-weight:710;letter-spacing:-.083em;line-height:.94;margin:clamp(17px,3vw,31px) 0 0;min-height:2lh}.slogan span{display:block}.slogan .accent{color:#252525}.slogan.shown .slogan-line{animation:arrive .26s ease-out both}@keyframes arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}.hero-end{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.65rem;margin-top:1.05rem}.hero-end p{margin:0;font-size:clamp(.94rem,1.7vw,1.12rem);line-height:1.5;color:var(--muted);max-width:30ch}.selectors{display:flex;align-items:center;gap:3px;flex:none}.selectors button{border:0;width:32px;height:32px;background:transparent;display:grid;place-items:center;cursor:pointer;border-radius:4px}.selectors button::before{content:"";width:13px;height:4px;border-radius:4px;background:#d6d6d1}.selectors button[aria-pressed=true]::before{background:#252525;width:18px}.under{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:18px 0 7px}.under a{font-size:.83rem;font-weight:650}.hint{display:inline-flex;align-items:center;gap:6px;color:#5a5a57}.hint:before{content:"";width:14px;height:14px;display:block;border:1px solid #c6c6c1;border-radius:50%;background:linear-gradient(90deg,transparent 47%,#8c8c85 47% 53%,transparent 53%) center/6px 6px no-repeat}.text-link{color:#393939}.terrain{position:relative;padding-top:12px;padding-bottom:clamp(36px,8vw,80px);isolation:auto;display:grid;gap:clamp(27px,6vw,74px)}.band{position:relative;min-width:0;min-height:185px;scroll-margin-top:20px;--tint:#FFFFFF;--trim:#ff8c00;--tear:0%;display:flex;align-items:stretch}.band:nth-of-type(2){--tint:#FFFFFF;--trim:#0047ff}.band:nth-of-type(3){--tint:#FFFFFF;--trim:#e8002d}.band-panel{display:grid;grid-template-columns:minmax(200px,.8fr) minmax(200px,1fr);align-items:center;column-gap:2rem;background:var(--tint);border:1px solid #E7E7E3;border-radius:13px;padding:clamp(21px,5vw,62px) clamp(29px,7vw,100px);width:100%;color:#252525}.label{display:flex;gap:.7rem;align-items:center}.label:before{content:"";height:.68rem;width:.68rem;border-radius:3px;transform:rotate(-10deg);background:var(--trim);flex:none}h2{font-size:clamp(37px,6.5vw,78px);line-height:.95;letter-spacing:-.078em;margin:0;font-weight:700}.band p{font-size:clamp(1rem,1.6vw,1.15rem);line-height:1.44;max-width:29ch;margin:.22rem 0 0;color:#525252}.sheet{position:absolute;inset:0;z-index:2;pointer-events:none;display:none;overflow:hidden;border-radius:13px}.motion-enabled .sheet{display:block}.sheet svg{display:block;height:100%;width:100%;overflow:hidden}.fold{display:none}.motion-enabled .fold{display:block}.student-flat,.student-canvas{display:block;width:100%;height:100%}.student-flat{overflow:visible}.student-canvas{position:absolute;inset:0;visibility:hidden}.traveller[data-renderer="3d"] .student-canvas{visibility:visible}.traveller[data-renderer="3d"] .student-flat{visibility:hidden}.traveller{position:absolute;width:var(--character-width,79px);aspect-ratio:93/181;top:0;left:0;z-index:3;pointer-events:none;opacity:0;will-change:transform;overflow:visible}.motion-enabled .traveller{opacity:1}.work{border-top:1px solid var(--edge);padding:clamp(44px,8vw,96px) 0 56px}.work h2{font-size:clamp(36px,6vw,70px)}.work .intro{font-size:1rem;color:var(--muted);margin:.95rem 0 1.65rem}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tile{padding:clamp(16px,2.7vw,28px);border:1px solid var(--edge);background:white;border-radius:11px;display:grid;gap:7px;align-content:start}.tile:hover{border-color:#acaca7}.tile strong{font-size:1.1rem;letter-spacing:-.025em}.tile span{font-size:.88rem;color:#525252;line-height:1.4}.footer{border-top:1px solid var(--edge);padding:20px 0;color:#5a5a57}.foot-inner{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.8rem}.footer-nav{display:flex;flex-wrap:wrap;gap:8px 18px}.footer-nav a:hover{text-decoration:underline}.footer .brand img{height:24px}.skip{position:absolute;z-index:9;top:2px;left:7px;background:white;padding:8px}.skip:not(:focus){clip-path:inset(50%)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.quiet-end{font-size:.78rem;color:#5a5a57}
+@media(max-width:640px){.nav{height:59px}.brand img{height:27px}.nav-links{font-size:.80rem}.hero{padding-top:24px;padding-bottom:7px}.hero-sheet{width:calc(100% - 26px);border-radius:14px;padding:24px 18px 21px}.hero-sheet:before{width:4px;height:23px;top:25px}.slogan{font-size:clamp(25px,8.7vw,55px);min-height:2.1lh}.hero-end{gap:4px;margin-top:.74rem;align-items:center}.hero-end p{font-size:.88rem}.selectors{gap:0;align-self:center}.selectors button{width:22px;height:27px}.selectors button::before{width:10px}.selectors button[aria-pressed=true]::before{width:13px}.band{min-height:169px}.band-panel{grid-template-columns:1fr;justify-items:start;align-content:center;gap:10px;padding:23px 35px}.band p{font-size:.96rem;max-width:25ch}.band h2{font-size:clamp(38px,12vw,63px)}.label{gap:.5rem}.label:before{width:.55rem;height:.55rem}.under{padding:18px 0 10px}.under a{font-size:.78rem}.tiles{grid-template-columns:1fr;gap:8px}.tile{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){.motion-enabled .sheet,.motion-enabled .traveller,.motion-enabled .fold{display:none}.slogan.shown .slogan-line{animation:none}}
+</style><link rel="stylesheet" href="/organisation.css"></head>
+<body><a class="skip" href="#work">Skip to our work</a><header id="top" class="header"><div class="wrap nav"><a class="brand" href="#top" aria-label="LUMA home"><img src="luma-logo-light.png" alt="LUMA"></a><nav class="nav-links" aria-label="Main navigation"><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/resources/">Resources</a><a href="/games/">Games</a><a href="/support/">Support</a></nav></div></header>
+<main><div class="mast" id="mast">
+<div class="hero wrap"><div class="hero-sheet" id="hero-card"><span class="eyebrow">For young people, by young people</span><h1 class="slogan" id="slogan" aria-label="Young people. More possibilities."><span class="slogan-line" id="line-a" aria-hidden="true">Young people.</span><span class="slogan-line accent" id="line-b" aria-hidden="true">More possibilities.</span></h1><div class="hero-end"><p>Find information. Speak up for change. Find your people.</p><div class="selectors" aria-label="Choose a headline and stop automatic changes"><button type="button" aria-label="Show Young people. More possibilities. and stop rotation" aria-pressed="true"></button><button type="button" aria-label="Show Your voice. It matters. and stop rotation" aria-pressed="false"></button><button type="button" aria-label="Show Find support. Move forward. and stop rotation" aria-pressed="false"></button></div></div></div><div class="under"><a class="hint" href="#inform">Scroll to explore</a><a class="text-link" href="#work">Skip to our work</a></div></div>
+<div class="wrap terrain" aria-label="What LUMA does">
+<section class="band" id="inform"><div class="band-panel"><div class="label"><h2>Inform.</h2></div><p>Find clear, youth-friendly information about your health, rights, and where to get support.</p></div><div class="sheet" aria-hidden="true"></div></section>
+<section class="band" id="advocate"><div class="band-panel"><div class="label"><h2>Advocate.</h2></div><p>Speak up about what needs to change, and help shape the decisions that affect young people.</p></div><div class="sheet" aria-hidden="true"></div></section>
+<section class="band" id="belong"><div class="band-panel"><div class="label"><h2>Belong.</h2></div><p>Find a community where you’re welcome as you are, and make room for someone else.</p></div><div class="sheet" aria-hidden="true"></div></section>
+</div>
+<div class="traveller" id="traveller" data-renderer="2d" aria-hidden="true"><svg class="student-flat" viewBox="-47 -83 94 182" aria-hidden="true"><g id="walker"><ellipse cx="0" cy="93" rx="29" ry="5" fill="#33234b" opacity=".11"/>
+ <g transform="scale(1 1)">
+ <g transform="translate(0 26)"><g class="leg-l"><path d="M-10 0l-3 33 4 27" stroke="#423052" stroke-width="15" stroke-linecap="round" fill="none"/><path d="M-11 59q8-3 13 5h-16z" fill="#22192a"/></g>
+ <g class="leg-r"><path d="M9 0l4 33-1 27" stroke="#423052" stroke-width="15" stroke-linecap="round" fill="none"/><path d="M11 59q9-3 15 5H9z" fill="#22192a"/></g></g>
+ <g transform="translate(-13 -16)"><g class="arm-l"><path d="M0 0l-6 20 7 17" stroke="#252525" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="1" cy="37" r="6.4" fill="#925639"/></g></g>
+ <path d="M-18-21q-17-9-23 8l-3 23q0 12 14 13l16-3 8-33z" fill="#d4b584" stroke="#261b3a" stroke-width="2"/><path d="M-33-5v14m9-28q18 5 16 20" stroke="#81663d" stroke-width="2" fill="none"/><path d="M-7-34h15v16H-7z" fill="#925639"/>
+ <path d="M-10-25q12 8 22 0 12 2 13 20l-3 33q-14 9-43 0l1-35q1-13 10-18z" fill="#252525" stroke="#261b3a" stroke-width="1.7"/>
+ <path d="M-14 15q16 4 30 0" fill="none" stroke="#fff" stroke-width="1.4" opacity=".35"/>
+ <path d="M-18-54q0-16 17-14 17-2 20 15l3 8-5 2q-4 14-16 13-15-1-19-15z" fill="#925639"/><path fill="#241b2a" d="M-16-52q-7-11 4-18 4-8 12-5 11-5 19 4 8 2 9 13l-9 4-5-5-8 4-6-4-10 8z"/><circle cx="11" cy="-51" r="1.5" fill="#261b3a"/><path d="M10-42q5 2 7 0" stroke="#542f35" stroke-linecap="round" fill="none"/>
+ <g transform="translate(18 -16)"><g class="arm-r"><path d="M0 0l4 22 9 11" stroke="#252525" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="13" cy="33" r="6.4" fill="#925639"/></g></g></g></g></svg></div>
+</div>
+<section class="work" id="work"><div class="wrap"><h2>Explore our work.</h2><p class="intro">Start wherever you need to.</p><div class="tiles"><a class="tile" href="/projects/"><strong>Projects</strong><span>See what’s ongoing and what’s in development.</span></a><a class="tile" href="/resources/"><strong>Resources</strong><span>Find practical guides and information.</span></a><a class="tile" href="/support/"><strong>Support LUMA</strong><span>Volunteer, give in kind, or ask about donations.</span></a></div></div></section>
+</main><footer class="footer"><div class="wrap foot-inner"><a class="brand" href="#top" aria-label="Back to the top"><img src="luma-logo-light.png" alt="LUMA"></a><p class="org-note">LUMA is a youth-led initiative in Nigeria.</p><nav class="footer-nav" aria-label="Footer"><a href="/projects/">Projects</a><a href="/blog/">Updates</a><a href="/games/">Games</a><a href="/support/#donations">Donations</a><a href="/contact/">Contact</a><a href="/fr/" hreflang="fr" lang="fr">Français</a></nav></div></footer>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], mix=(a,b,t)=>a+(b-a)*t, cap=v=>Math.max(0,Math.min(1,v)), ease=t=>t*t*(3-2*t), phase=(v,a,b)=>cap((v-a)/(b-a));
+const reduced=matchMedia('(prefers-reduced-motion: reduce)'); const mast=$('#mast'), hero=$('#hero-card'), el=$('#traveller'), lead=$('#walker'), bands=all('.band');
+const buttons=all('.selectors button'), slogans=[['Young people.','More possibilities.'],['Your voice.','It matters.'],['Find support.','Move forward.']];
+let headline=0, rotation, manual=false;
+function show(i){headline=i;$('#line-a').textContent=slogans[i][0];$('#line-b').textContent=slogans[i][1];$('#slogan').setAttribute('aria-label',slogans[i].join(' '));$('#slogan').classList.remove('shown');void $('#slogan').offsetWidth;$('#slogan').classList.add('shown');buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));}
+function cycle(){clearInterval(rotation);if(!manual&&!reduced.matches&&!document.hidden)rotation=setInterval(()=>show((headline+1)%3),3000);}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{manual=true;show(i);cycle();}));
+addEventListener('keydown',e=>{if(e.key==='Escape'){manual=true;cycle();}});
+document.addEventListener('visibilitychange',cycle);
+const [ll,rr,la,ra]=['.leg-l','.leg-r','.arm-l','.arm-r'].map(s=>lead.querySelector(s));
+const folds=bands.map((b,i)=>{const sheet=b.querySelector('.sheet');sheet.innerHTML='<svg viewBox="0 0 1000 200" preserveAspectRatio="none"><path class="paper-shadow" fill="#242424" opacity=".10"/><path class="paper" fill="#fff" stroke="#E7E7E3" stroke-width="1.2" vector-effect="non-scaling-stroke"/><path class="edge-line" fill="none" stroke="#E7E7E3" stroke-width="1" vector-effect="non-scaling-stroke"/><path class="corner" fill="#EFEFEB" stroke="#E7E7E3" stroke-width="1" vector-effect="non-scaling-stroke"/><path class="crease" fill="none" stroke="'+['#ff8c00','#0047ff','#e8002d'][i]+'" stroke-width="2" vector-effect="non-scaling-stroke" opacity=".6"/></svg>';return [...sheet.querySelectorAll('path')];});
+let layout, raf=0;
+function measure(){
+ const root=mast.getBoundingClientRect(),c=hero.getBoundingClientRect(),h=innerHeight,w=innerWidth, mobile=w<641;
+ const bounds=bands.map(b=>{const r=b.getBoundingClientRect();return{x:r.left-root.left,y:r.top-root.top,w:r.width,h:r.height};});
+ const start=bounds.map((b,i)=>Math.max(47,scrollY+root.top+b.y+b.h*.53-h*(mobile?.78:.71)));
+ for(let i=0;i<bounds.length;i++)bounds[i].start=i===0?start[i]:Math.max(start[i],bounds[i-1].start+156);
+ const rt=scrollY+root.top+c.bottom-root.top;
+ layout={rootW:root.width,mobile,bounds,peekX:c.right-root.left,peekY:c.bottom-root.top,peekTime:Math.max(35,rt-h*.79),scrollEnd:document.documentElement.scrollHeight-h};
+ el.style.setProperty('--character-width',mobile?'65px':'86px');
+}
+function paper(i,t){
+ const [shadow,face,edge,corner,crease]=folds[i],reverse=i!==1;
+ const ax=mix(976,-35,t), ripple=[-7,10,-10,8,-5,10,-7,7,0], map=x=>reverse?x:1000-x;
+ const points=ripple.map((j,k)=>[map(ax+j*(.63+.37*Math.sin(Math.PI*t))),k*25]);
+ const jag=points.map(pair=>pair.map(x=>x.toFixed(1)).join(' ')).join(' L');
+ const end=reverse?0:1000;
+ const path='M'+end+' 0 L'+jag+' L'+end+' 200 Z';
+ face.setAttribute('d',path);shadow.setAttribute('d',path);shadow.setAttribute('transform','translate('+(reverse?3:-3)+' 2)');
+ edge.setAttribute('d','M'+jag);
+ const edgeX=map(ax), vx=reverse?-1:1;
+ const x=cap(edgeX/1000)*1000, f=10+Math.sin(t*Math.PI)*16;
+ corner.setAttribute('d','M'+x+' 78 l'+vx*f+' 12 '+(-vx*f)+' 32 z');
+ crease.setAttribute('d','M'+x+' 91 l'+vx*f*.45+' 6');
+ const hide=t>.985?'0':'1'; face.style.opacity=hide;shadow.style.opacity=hide;edge.style.opacity=hide;corner.style.opacity=hide;crease.style.opacity=hide;
+ bands[i].dataset.open=t.toFixed(3);
+}
+function rot(x,o){x.setAttribute('transform','rotate('+o.toFixed(1)+')');}
+function render(){
+ raf=0;document.documentElement.classList.toggle('motion-enabled',!reduced.matches);
+ if(reduced.matches)return;
+ if(!layout)measure();const {bounds,peekX,peekY,peekTime,mobile,scrollEnd,rootW}=layout,y=scrollY;
+ let x=peekX-29,feet=peekY-3,turn=1,stride=0,pull=0;
+ const D=[];let prior={stop:0,x:peekX-29,y:peekY-3};
+ for(let i=0;i<3;i++){
+  const b=bounds[i],dir=i===1?1:-1;
+  const a=b.start, next=bounds[i+1]?.start;
+  const length=Math.max(60,Math.min(next? (next-a)*.59:scrollEnd-a-30,mobile?145:220));
+  const p=phase(y,a,a+length),t=ease(p);paper(i,t);
+  const sz=mobile?17:28, startX=dir<0?b.x+b.w-sz:b.x+sz,endX=dir<0?b.x+sz:b.x+b.w-sz,fy=b.y+b.h*(mobile?.77:.77);
+  D.push({a,length,startX,endX,fy,dir,t,p});
+ }
+ let matched=false;
+ if(y<Math.min(D[0].a*.41,Math.max(35,peekTime))){
+   const t=ease(phase(y,4,Math.min(D[0].a*.41,Math.max(35,peekTime))));
+   x=mix(peekX-28,Math.min(rootW-24,peekX+15),t);feet=mix(peekY-3,peekY+48,t);turn=1;stride=10*t;
+   matched=true;
+ }else{prior={stop:Math.min(D[0].a*.41,Math.max(35,peekTime)),x:Math.min(rootW-24,peekX+15),y:peekY+48};}
+ for(let i=0;i<D.length&&!matched;i++){
+  const d=D[i];
+  if(y<d.a){
+    const w=phase(y,prior.stop,d.a),t=ease(w);
+    x=mix(prior.x,d.startX,t);feet=mix(prior.y,d.fy,t);
+    turn=d.startX-prior.x<0?-1:1;stride=Math.sin((y-prior.stop)*.105)*21*Math.min(1,w*8,(1-w)*7);matched=true;
+  }else if(d.p<1){
+    x=mix(d.startX,d.endX,d.t);feet=d.fy;turn=d.dir;pull=ease(phase(d.p,0,.16))*(1-ease(phase(d.p,.87,1)));stride=Math.sin(d.t*Math.abs(d.endX-d.startX)*.15)*17;matched=true;
+  }else{prior={stop:d.a+d.length,x:d.endX,y:d.fy};}
+ }
+ if(!matched){const q=ease(phase(y,prior.stop,prior.stop+(mobile?84:142)));x=mix(prior.x,prior.x-31,q);feet=mix(prior.y,bounds[2].y+bounds[2].h+(mobile?31:47),q);turn=-1;stride=Math.sin(q*14)*17*Math.sin(q*Math.PI);el.style.opacity=String(1-ease(phase(q,.72,1)));}else{el.style.opacity='1';}
+ const factor=(mobile?65:86)/94;
+ el.style.transform='translate3d('+(x-47*factor).toFixed(2)+'px,'+(feet-174*factor-Math.abs(stride)*.06).toFixed(2)+'px,0)';
+ lead.setAttribute('transform','scale('+turn+' 1)');rot(ll,stride);rot(rr,-stride);rot(la,-stride*.54);rot(ra,stride*.46-96*pull);
+ window.lumaLastPose={turn,stride,pull,peek:y<D[0].a};window.lumaStudent?.pose(window.lumaLastPose);
+ el.dataset.state=y<D[0].a?'peek':y<D[1].a?'inform':y<D[2].a?'advocate':'belong';
+}
+function request(){if(!raf)raf=requestAnimationFrame(render)}
+function reset(){layout=null;request()}
+addEventListener('scroll',request,{passive:true});addEventListener('resize',reset,{passive:true});addEventListener('load',reset);reduced.addEventListener('change',()=>{cycle();reset();});cycle();request();
+</script><script type="module" src="/student-3d.js"></script></body></html>
