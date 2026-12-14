@@ -39,12 +39,14 @@ footer nav{width:100%}
 
 .luma-contact form{display:grid;gap:1rem;margin:1.6rem 0}
 .luma-contact label{display:block;font-weight:650;margin-bottom:.4rem}
-.luma-contact select,.luma-contact textarea{display:block;width:100%;border:1px solid #635f59;border-radius:.55rem;background:#fff;color:#1e1e1b;padding:.8rem;font:inherit}
+.luma-contact select,.luma-contact input[type=email],.luma-contact textarea{display:block;width:100%;border:1px solid #635f59;border-radius:.55rem;background:#fff;color:#1e1e1b;padding:.8rem;font:inherit}
 .luma-contact textarea{resize:vertical}
-.luma-contact select:focus-visible,.luma-contact textarea:focus-visible,.luma-contact button:focus-visible{outline:3px solid #0047ff;outline-offset:3px}
+.luma-contact select:focus-visible,.luma-contact input[type=email]:focus-visible,.luma-contact textarea:focus-visible,.luma-contact button:focus-visible{outline:3px solid #0047ff;outline-offset:3px}
 .luma-contact .contact-actions{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
 .luma-contact .text-action{font:inherit;padding:.55rem;color:inherit;border:0;background:transparent;text-decoration:underline;cursor:pointer}
 .luma-contact .form-status{margin:0;line-height:1.55}.luma-contact .form-status:empty{display:none}
 
 #learning-game .contact-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1rem 0}
 #learning-game [hidden]{display:none!important}#learning-game button:disabled{opacity:.58;cursor:default}#learning-game p[role=status]{min-height:1rem;margin:.65rem 0}
+
+.luma-contact button:disabled{opacity:.62;cursor:wait}.luma-contact [hidden]{display:none!important}.contact-fallback summary{font-weight:650;cursor:pointer;width:fit-content}.contact-fallback summary:focus-visible{outline:3px solid #0047ff;outline-offset:3px}
