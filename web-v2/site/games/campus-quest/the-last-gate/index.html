@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A branching Campus Quest story. Make choices, explore a fictional Nigerian campus and see who makes it to the Open Yard.">
+<title>The Last Gate • Campus Quest • LUMA Games</title>
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="../quest.css"><link rel="stylesheet" href="./gate.css">
+<script type="module" src="./play.js"></script></head>
+<body>
+<header class="site-head"><a class="back" href="/games/">← LUMA Games</a><a class="back" href="../">Play the short Campus Quest</a></header>
+<main>
+ <header class="intro"><div><p class="overline"><i></i> CAMPUS QUEST · STORY MODE</p><h1>The Last Gate</h1><p>The Open Yard starts at five. The gate is locked, a screenshot says it’s cancelled, and you’re holding the key to the sound box.</p></div><span class="time">8 CHAPTERS · 4 ENDINGS</span></header>
+ <section class="game" aria-label="The Last Gate">
+  <div class="stage"><canvas id="world" tabindex="0" aria-label="Campus map. Tap the active marker to walk, then tap again to talk. With a keyboard, use arrow keys or WASD to move and Enter to talk. Quick Travel plays the same story without the map."></canvas><div class="map-chip"><i></i> OPEN YARD · FRIDAY</div><div id="location" class="location">CAMPUS QUAD</div><button id="talk" class="talk" type="button" hidden></button></div>
+  <aside class="mission" aria-label="Story controls">
+    <div class="mission-head"><span>FIELD NOTES</span><small id="progress"></small></div>
+    <div class="field"><p class="overline" id="place"></p><h2 id="objective"></h2><p id="status" role="status"></p></div>
+    <button id="travel" class="primary" type="button">Start story</button>
+    <p class="play-help">Quick Travel lets you play without the map. Or tap the map marker to walk there, then choose Talk. Keyboard: arrows or WASD, then Enter.</p>
+    <button id="restart" class="restart" type="button">Restart story</button>
+  </aside>
+ </section>
+ <p class="foot">Fictional campus. No account or personal details. Progress stays on this device if your browser allows local saves.</p>
+ <noscript><p>This interactive story needs JavaScript.</p></noscript>
+</main>
+<dialog id="scene" aria-labelledby="scene-title">
+ <div class="dialog-body">
+  <div class="dialog-top"><p class="overline" id="scene-kicker"></p><button id="close" type="button" aria-label="Back to campus">×</button></div>
+  <h2 id="scene-title" tabindex="-1"></h2><div id="story"></div><p id="feedback" hidden></p><div id="options"></div>
+ </div>
+</dialog>
+</body></html>
